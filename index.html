@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería Interactiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Galería Interactiva</h1>
+
+  <!-- Pantalla principal -->
+  <div id="viewer">
+    Pase el ratón por encima de una imagen para mostrarla aquí
+  </div>
+
+  <!-- Galería de miniaturas -->
+  <div class="gallery">
+    <img src="1_i.jpeg" alt="Deepool" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+    <img src="2_i.jpeg" alt="Deepool two" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+    <img src="3_i.jpeg" alt="Guerrero de Hielo" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+    <img src="4_i.jpeg" alt="Bruja Escarlata" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+    <img src="5_i.jpeg" alt="Capitan América" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+    <img src="6_i.jpeg" alt="Dr Strange" onmouseover="upDate(this)" onmouseout="deshacer()" onfocus="upDate(this)" onblur="deshacer()" tabindex="0">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
